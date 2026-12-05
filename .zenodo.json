@@ -1,0 +1,34 @@
+{
+  "title": "FoxAway Research: airfare price data for Russia and the CIS",
+  "upload_type": "dataset",
+  "description": "<p>Aggregated airfare research by <a href=\"https://foxaway.app/research/\">FoxAway</a>, a service that finds flights cheaper than usual from 300+ departure cities in Russia, Central Asia and the Caucasus.</p><p>Includes a daily airfare price index (100 = usual price of the same route in the same month) and summary tables behind published studies: New Year 2027 fares by city and country, last-minute vs early booking, cheapest day of the week, how long a cheap fare lasts, direct-flight premium, flights abroad from CIS capitals and more. Only aggregated figures, no individual ticket prices.</p><p>Сводные исследования цен на авиабилеты из России и СНГ: индекс цен по дням и таблицы к опубликованным исследованиям FoxAway. Цитировать: «По данным FoxAway, foxaway.app/dannye/…».</p><p>Terms: quoting with credit to FoxAway is allowed; bulk scraping, resale and training machine-learning models on the data are not allowed. See LICENSE.md.</p>",
+  "creators": [
+    {
+      "name": "FoxAway"
+    }
+  ],
+  "license": "other-closed",
+  "access_right": "open",
+  "language": "rus",
+  "keywords": [
+    "airfare",
+    "flight prices",
+    "price index",
+    "Russia",
+    "CIS",
+    "Central Asia",
+    "travel",
+    "авиабилеты",
+    "цены на авиабилеты"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://foxaway.app/research/",
+      "relation": "isSupplementTo"
+    },
+    {
+      "identifier": "https://foxaway.app/dannye/",
+      "relation": "isDerivedFrom"
+    }
+  ]
+}

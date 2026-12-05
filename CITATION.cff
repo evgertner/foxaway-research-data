@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use these figures, please cite FoxAway as below."
+type: dataset
+title: "FoxAway Research: airfare price data for Russia and the CIS"
+authors:
+  - name: "FoxAway"
+    website: "https://foxaway.app"
+    email: "evgertner@gmail.com"
+url: "https://foxaway.app/research/"
+repository: "https://github.com/evgertner/foxaway-research-data"
+license-url: "https://github.com/evgertner/foxaway-research-data/blob/main/LICENSE.md"
+keywords:
+  - airfare
+  - flight prices
+  - price index
+  - Russia
+  - CIS
+  - Central Asia
+  - travel
+  - авиабилеты
+  - цены на авиабилеты
+abstract: "Aggregated airfare research by FoxAway: a daily airfare price index (100 = usual price) and summary tables behind published studies on New Year fares, last-minute vs early booking, cheapest day of the week and flights from Russia and CIS cities."
