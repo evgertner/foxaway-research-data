@@ -9,6 +9,24 @@ The same numbers are published, with charts and methodology, at [foxaway.app/dan
 ## Datasets / Наборы данных
 
 <!-- datasets:start -->
+| Dataset / Набор | Date | Rows | Files | Source |
+|---|---|---|---|---|
+| **FoxAway airfare price index, daily (100 = usual price)**<br>Дороже или дешевле обычного сейчас авиабилеты: индекс цен FoxAway по дням | 2026-12-04 | 32 | [CSV](data/indeks-cen.csv) · [JSON](data/indeks-cen.json) | [foxaway.app](https://foxaway.app/dannye/indeks-cen/) |
+| **New Year 2027 flights: how much more expensive than usual**<br>Насколько дороже авиабилеты на Новый год 2027? | 2026-12-04 | 30 | [CSV](data/novyi-god-2027.csv) · [JSON](data/novyi-god-2027.json) | [foxaway.app](https://foxaway.app/dannye/novyi-god-2027/) |
+| **New Year 2027: cheapest typical fare by departure city**<br>Откуда дешевле всего авиабилеты на Новый год? | 2026-12-04 | 90 | [CSV](data/novyi-god-goroda.csv) · [JSON](data/novyi-god-goroda.json) | [foxaway.app](https://foxaway.app/dannye/novyi-god-goroda/) |
+| **Flights abroad: Yerevan and neighbours vs Moscow**<br>Где дешевле авиабилеты за границу: из Еревана или из Москвы? | 2026-11-23 | 5 | [CSV](data/erevan-i-sosedi.csv) · [JSON](data/erevan-i-sosedi.json) | [foxaway.app](https://foxaway.app/dannye/erevan-i-sosedi/) |
+| **Countries where flights abroad are cheaper than from Russia**<br>Из каких стран авиабилеты за границу дешевле, чем из России? | 2026-11-23 | 7 | [CSV](data/strany-za-granicu.csv) · [JSON](data/strany-za-granicu.json) | [foxaway.app](https://foxaway.app/dannye/strany-za-granicu/) |
+| **CIS capitals: foreign destinations reachable under 10,000 RUB**<br>Из какой столицы СНГ больше всего авиабилетов за границу до 10 000 ₽? | 2026-11-23 | 10 | [CSV](data/za-10-tysyach.csv) · [JSON](data/za-10-tysyach.json) | [foxaway.app](https://foxaway.app/dannye/za-10-tysyach/) |
+| **Cheapest one-way fares to the sea in December**<br>Сколько стоят самые дешевые авиабилеты к морю в декабре? | 2026-11-23 | 8 | [CSV](data/more-v-dekabre.csv) · [JSON](data/more-v-dekabre.json) | [foxaway.app](https://foxaway.app/dannye/more-v-dekabre/) |
+| **Cheapest day of the week to fly: myth check**<br>В какой день недели авиабилеты дешевле всего? | 2026-11-23 | 3 | [CSV](data/den-nedeli.csv) · [JSON](data/den-nedeli.json) | [foxaway.app](https://foxaway.app/dannye/den-nedeli/) |
+| **How far you can fly for 10,000 RUB**<br>Как далеко можно улететь на авиабилете за 10 000 ₽? | 2026-11-23 | 3 | [CSV](data/daleko-za-10-tysyach.csv) · [JSON](data/daleko-za-10-tysyach.json) | [foxaway.app](https://foxaway.app/dannye/daleko-za-10-tysyach/) |
+| **Cheapest departure cities for Istanbul, Dubai and Bangkok**<br>Откуда дешевле всего авиабилеты в Стамбул, Дубай и Бангкок? | 2026-11-23 | 3 | [CSV](data/stambul-dubai-bangkok.csv) · [JSON](data/stambul-dubai-bangkok.json) | [foxaway.app](https://foxaway.app/dannye/stambul-dubai-bangkok/) |
+| **Domestic Russian flights under 2,000 RUB**<br>Где найти авиабилеты по России дешевле 2 000 ₽? | 2026-11-23 | 3 | [CSV](data/deshevo-po-rossii.csv) · [JSON](data/deshevo-po-rossii.json) | [foxaway.app](https://foxaway.app/dannye/deshevo-po-rossii/) |
+| **Price premium for a direct flight abroad**<br>Насколько дороже авиабилеты на прямой рейс за границу? | 2026-11-23 | 3 | [CSV](data/pryamoi-reis.csv) · [JSON](data/pryamoi-reis.json) | [foxaway.app](https://foxaway.app/dannye/pryamoi-reis/) |
+| **Last-minute fares vs booking 17+ days ahead**<br>Когда авиабилеты в последний момент дешевле купленных заранее? | 2026-11-23 | 8 | [CSV](data/poslednii-moment.csv) · [JSON](data/poslednii-moment.json) | [foxaway.app](https://foxaway.app/dannye/poslednii-moment/) |
+| **How many days a cheap fare lasts**<br>Сколько дней держится дешевая цена на авиабилет? | 2026-11-23 | 6 | [CSV](data/skolko-zhivet-cena.csv) · [JSON](data/skolko-zhivet-cena.json) | [foxaway.app](https://foxaway.app/dannye/skolko-zhivet-cena/) |
+| **Foreign cities cheaper to reach from Moscow than domestic ones**<br>Куда из Москвы авиабилеты за границу дешевле, чем по России? | 2026-11-23 | 4 | [CSV](data/stambul-deshevle-rossii.csv) · [JSON](data/stambul-deshevle-rossii.json) | [foxaway.app](https://foxaway.app/dannye/stambul-deshevle-rossii/) |
+| **Did New Year fares rise during November**<br>Подорожали ли авиабилеты на Новый год за ноябрь? | 2026-11-23 | 3 | [CSV](data/novogodnie-ne-podorozhali.csv) · [JSON](data/novogodnie-ne-podorozhali.json) | [foxaway.app](https://foxaway.app/dannye/novogodnie-ne-podorozhali/) |
 <!-- datasets:end -->
 
 `datasets.csv` lists all datasets with titles, dates and file paths.

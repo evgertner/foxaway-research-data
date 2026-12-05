@@ -96,8 +96,8 @@ def main() -> None:
         table.append(f"| **{r['title_en']}**<br>{r['title_ru']} | {r['date']} | {r['rows']} | "
                      f"[CSV]({r['csv']}) · [JSON]({r['json']}) | [foxaway.app]({r['source_page']}) |")
     readme = (ROOT / "README.md").read_text(encoding="utf-8")
-    new = re.sub(r"(<!-- datasets:start -->\n).*?(\n<!-- datasets:end -->)",
-                 lambda m: m.group(1) + "\n".join(table) + m.group(2), readme, flags=re.S)
+    new = re.sub(r"(<!-- datasets:start -->).*?(<!-- datasets:end -->)",
+                 lambda m: m.group(1) + "\n" + "\n".join(table) + "\n" + m.group(2), readme, flags=re.S)
     (ROOT / "README.md").write_text(new, encoding="utf-8")
     print(f"{len(rows)} datasets")
 
