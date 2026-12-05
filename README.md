@@ -1,5 +1,9 @@
 # FoxAway Research: airfare price data for Russia and the CIS
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24868386.svg)](https://doi.org/10.5281/zenodo.24868386)
+
+DOI (all versions): 10.5281/zenodo.24868386 · Zenodo: https://zenodo.org/records/24868387
+
 Aggregated airfare research by [FoxAway](https://foxaway.app/research/), a service that finds flights cheaper than usual from 300+ departure cities in Russia, Central Asia and the Caucasus. Each dataset is a summary table behind one of our published studies: a daily price index, New Year fares, last-minute vs early booking, cheapest day of the week and more.
 
 The same numbers are published, with charts and methodology, at [foxaway.app/dannye/](https://foxaway.app/dannye/). This repository keeps them in one place with stable file names and versioned releases.
