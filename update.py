@@ -24,14 +24,14 @@ UA = {"User-Agent": "foxaway-research-data-updater"}
 
 # English titles for the catalog (Russian title comes from the page itself).
 EN = {
-    "indeks-cen": "FoxAway airfare price index, daily (100 = usual price)",
+    "indeks-cen": "FoxAway airfare price index, daily (100 = average price since 1 November 2026)",
     "novyi-god-2027": "New Year 2027 flights: how much more expensive than usual",
     "novyi-god-goroda": "New Year 2027: cheapest typical fare by departure city",
     "erevan-i-sosedi": "Flights abroad: Yerevan and neighbours vs Moscow",
     "strany-za-granicu": "Countries where flights abroad are cheaper than from Russia",
     "za-10-tysyach": "CIS capitals: foreign destinations reachable under 10,000 RUB",
     "daleko-za-10-tysyach": "How far you can fly for 10,000 RUB",
-    "more-v-dekabre": "Cheapest one-way fares to the sea in December",
+    "more-v-dekabre": "Cheapest one-way fares to the sea",
     "den-nedeli": "Cheapest day of the week to fly: myth check",
     "deshevo-po-rossii": "Domestic Russian flights under 2,000 RUB",
     "stambul-dubai-bangkok": "Cheapest departure cities for Istanbul, Dubai and Bangkok",
@@ -39,8 +39,12 @@ EN = {
     "pryamoi-reis": "Price premium for a direct flight abroad",
     "poslednii-moment": "Last-minute fares vs booking 17+ days ahead",
     "skolko-zhivet-cena": "How many days a cheap fare lasts",
-    "novogodnie-ne-podorozhali": "Did New Year fares rise during November",
+    "novogodnie-ne-podorozhali": "Did New Year fares rise",
+    "pered-prazdnikami": "Flights from Moscow before New Year 2027: price by departure date",
+    "zima-iz-sng": "Winter fares from Almaty, Tashkent and Bishkek vs the usual price",
 }
+# Series published one file per month: /dannye/<series>/<YYYY-MM>/data.csv
+SERIES = {"indeks-zaderzhek": "CIS airport delay index"}
 
 
 def get(url: str) -> bytes:
@@ -59,8 +63,13 @@ def dataset_ids() -> list[str]:
     return ids
 
 
-def page_h1(i: str) -> str:
-    s = get(f"{BASE}/dannye/{i}/").decode()
+def months(series: str) -> list[str]:
+    s = get(f"{BASE}/dannye/{series}/").decode()
+    return sorted(set(re.findall(rf"/dannye/{series}/(\d{{4}}-\d{{2}})/", s)))
+
+
+def page_h1(path: str) -> str:
+    s = get(f"{BASE}/dannye/{path}/").decode()
     m = re.search(r"<h1[^>]*>(.*?)</h1>", s, re.S)
     return html.unescape(re.sub(r"<[^>]+>", "", m.group(1))).strip() if m else ""
 
@@ -68,19 +77,25 @@ def page_h1(i: str) -> str:
 def main() -> None:
     DATA.mkdir(exist_ok=True)
     rows = []
+    jobs = []                                                            # file id, page path, file url without extension, English title
     for i in dataset_ids():
-        js = get(f"{BASE}/dannye/{i}.json")
-        cs = get(f"{BASE}/dannye/{i}.csv")
+        if i in SERIES:
+            jobs += [(f"{i}-{m}", f"{i}/{m}", f"{BASE}/dannye/{i}/{m}/data", f"{SERIES[i]}, {m}") for m in months(i)]
+        else:
+            jobs.append((i, i, f"{BASE}/dannye/{i}", EN.get(i, "")))
+    for i, path, base, title_en in jobs:
+        js = get(f"{base}.json")
+        cs = get(f"{base}.csv")
         meta = json.loads(js)
         (DATA / f"{i}.json").write_bytes(js)
         (DATA / f"{i}.csv").write_bytes(cs)
         rows.append({
             "id": i,
-            "title_ru": page_h1(i) or meta.get("title", ""),
-            "title_en": EN.get(i, ""),
+            "title_ru": page_h1(path) or meta.get("title", ""),
+            "title_en": title_en,
             "date": meta.get("date", ""),
-            "rows": len(list(csv.reader(io.StringIO(cs.decode("utf-8-sig"))))) - 1,
-            "source_page": meta.get("url", f"{BASE}/dannye/{i}/"),
+            "rows": sum(len(x) > 1 for x in csv.reader(io.StringIO(cs.decode("utf-8-sig")))) - 1,  # a trailing one-cell note is not a row
+            "source_page": meta.get("url", f"{BASE}/dannye/{path}/"),
             "csv": f"data/{i}.csv",
             "json": f"data/{i}.json",
         })

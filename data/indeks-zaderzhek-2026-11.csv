@@ -1,0 +1,20 @@
+scope,direction,code,name,country,flights,known,ontime_pct,late15_pct,late60_pct,cancel_pct,avg_delay_min
+airport,arr,ALA,Алматы,Казахстан,1773,1662,84.7,15.3,4.0,4.9,9.7
+airport,arr,TBS,Тбилиси,Грузия,762,706,82.3,17.7,4.7,7.3,12.0
+airport,arr,EVN,Ереван (Звартноц),Армения,779,748,72.2,27.8,9.6,3.7,20.0
+airport,arr,SGC,Сургут,Россия,380,369,67.5,32.5,14.9,0.0,37.1
+airport,arr,SVO,Москва (Шереметьево),Россия,4596,4536,66.3,33.7,16.0,0.8,31.7
+airport,arr,TAS,Ташкент,Узбекистан,1581,1461,60.6,39.4,12.4,1.2,25.4
+airport,dep,EVN,Ереван (Звартноц),Армения,785,752,70.7,29.3,10.4,3.8,20.7
+airline_arrivals,arr,TK,Turkish Airlines,,187,182,96.7,3.3,1.1,0.0,2.6
+airline_arrivals,arr,FS,FlyArystan,,294,281,94.3,5.7,1.8,2.4,3.7
+airline_arrivals,arr,KC,Air Astana,,655,628,89.3,10.7,2.9,3.2,7.7
+airline_arrivals,arr,UH,Silk Avia,,188,175,89.1,10.9,1.7,2.1,5.6
+airline_arrivals,arr,SU,Аэрофлот,,2988,2961,71.7,28.3,11.3,0.5,23.6
+airline_arrivals,arr,DV,SCAT,,366,358,69.0,31.0,6.7,1.4,16.4
+airline_arrivals,arr,FV,Россия,,674,652,67.5,32.5,17.0,1.8,32.7
+airline_arrivals,arr,3F,FLYONE Armenia,,168,161,65.8,34.2,12.4,4.2,26.2
+airline_arrivals,arr,UT,Utair,,296,286,59.4,40.6,20.6,0.0,52.7
+airline_arrivals,arr,HY,Uzbekistan Airways,,600,566,58.5,41.5,8.7,0.5,20.3
+airline_arrivals,arr,C6,Centrum Air,,263,245,50.2,49.8,19.6,0.0,39.0
+airline_arrivals,arr,DP,Победа,,572,555,27.9,72.1,46.8,1.7,83.8

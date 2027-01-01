@@ -1,0 +1,934 @@
+{
+ "id": "indeks-zaderzhek/2026-11",
+ "title": "Индекс задержек аэропортов СНГ за ноябрь 2026",
+ "url": "https://foxaway.app/dannye/indeks-zaderzhek/2026-11/",
+ "publisher": "FoxAway",
+ "date": "2026-11-30",
+ "period": {
+  "from": "2026-11-16",
+  "to": "2026-11-30",
+  "month_closed": true
+ },
+ "period_and_sample": "Табло аэропортов, архив FoxAway, с 16 по 30 ноября 2026 года: 9 871 прилетов в 6 аэропортов России, Узбекистана, Казахстана, Кыргызстана, Таджикистана, Армении, Грузии и Азербайджана. Опоздание — на 15 минут и больше относительно расписания (как у OAG и Cirium), сильное — на 60 и больше. «Вовремя» — остальные рейсы с известным временем. Отмены считаем от всех рейсов табло, средняя задержка — по всем рейсам с известным временем, досрочные прилеты считаем нулем. Код-шеринг и повторы одного рейса не считаем дважды, вчерашние рейсы с невозможной задержкой не берем. Основной показатель — прилеты: у них табло пишет фактическое время посадки. Аэропорт входит в индекс, если по его табло набралось достаточно рейсов с подтвержденным фактическим временем; 49 табло в расчет не вошли и перечислены в data.json с причиной. Вылеты показываем отдельно и только там, где табло подтверждено. Это замер по табло, а не официальная статистика Росавиации или авиавластей других стран: аэропорты, которых нет в списке, не оцениваем. Архив FoxAway ведется с 15 ноября 2026 года, поэтому ноябрь считаем с 16-го числа.",
+ "summary": "В ноябре 2026 (с 16 по 30 ноября) вовремя, в пределах 15 минут от расписания, прилетели 70% рейсов в 6 аэропортов СНГ: лучше всего в Алматы (85%), хуже всего в Ташкенте (61%). На час и больше опоздали 12% рейсов, отменены 2,3%.",
+ "key_numbers": [
+  {
+   "value": "70%",
+   "meaning": "прилетов вовремя (в пределах 15 минут) в 6 аэропортах СНГ"
+  },
+  {
+   "value": "Алматы: 85%",
+   "meaning": "самый пунктуальный аэропорт месяца по прилетам"
+  },
+  {
+   "value": "Ташкент: 61%",
+   "meaning": "аэропорт, где чаще всего опаздывают: вовремя меньше всего прилетов"
+  }
+ ],
+ "definitions": {
+  "late15": "рейс опоздал на 15 минут и больше относительно расписания",
+  "late60": "на 60 минут и больше",
+  "ontime": "100% минус опоздавшие на 15+ минут, среди рейсов с известным временем",
+  "cancel_pct": "отмены от всех рейсов табло",
+  "avg_delay_min": "среднее по рейсам с известным временем, досрочные считаем нулем",
+  "main_metric": "прилеты, фактическое время посадки"
+ },
+ "total_arrivals": {
+  "flights": 9871,
+  "known": 9482,
+  "cancelled": 227,
+  "late15": 2809,
+  "late60": 1133,
+  "ontime_pct": 70.4,
+  "late15_pct": 29.6,
+  "late60_pct": 11.9,
+  "cancel_pct": 2.3,
+  "avg_delay_min": 24.7,
+  "actual_share_pct": 92.9
+ },
+ "airports_arrivals": [
+  {
+   "code": "ALA",
+   "name": "Алматы",
+   "country": "Казахстан",
+   "flights": 1773,
+   "known": 1662,
+   "cancelled": 86,
+   "late15": 254,
+   "late60": 66,
+   "ontime_pct": 84.7,
+   "late15_pct": 15.3,
+   "late60_pct": 4.0,
+   "cancel_pct": 4.9,
+   "avg_delay_min": 9.7,
+   "actual_share_pct": 88.7,
+   "airlines": [
+    {
+     "code": "FS",
+     "name": "FlyArystan",
+     "flights": 288,
+     "known": 276,
+     "cancelled": 7,
+     "late15": 15,
+     "late60": 5,
+     "ontime_pct": 94.6,
+     "late15_pct": 5.4,
+     "late60_pct": 1.8,
+     "cancel_pct": 2.4,
+     "avg_delay_min": 3.7,
+     "actual_share_pct": 94.6
+    },
+    {
+     "code": "KC",
+     "name": "Air Astana",
+     "flights": 615,
+     "known": 588,
+     "cancelled": 21,
+     "late15": 65,
+     "late60": 18,
+     "ontime_pct": 88.9,
+     "late15_pct": 11.1,
+     "late60_pct": 3.1,
+     "cancel_pct": 3.4,
+     "avg_delay_min": 7.9,
+     "actual_share_pct": 90.0
+    },
+    {
+     "code": "DV",
+     "name": "SCAT",
+     "flights": 356,
+     "known": 348,
+     "cancelled": 5,
+     "late15": 108,
+     "late60": 22,
+     "ontime_pct": 69.0,
+     "late15_pct": 31.0,
+     "late60_pct": 6.3,
+     "cancel_pct": 1.4,
+     "avg_delay_min": 16.1,
+     "actual_share_pct": 87.6
+    }
+   ]
+  },
+  {
+   "code": "TBS",
+   "name": "Тбилиси",
+   "country": "Грузия",
+   "flights": 762,
+   "known": 706,
+   "cancelled": 56,
+   "late15": 125,
+   "late60": 33,
+   "ontime_pct": 82.3,
+   "late15_pct": 17.7,
+   "late60_pct": 4.7,
+   "cancel_pct": 7.3,
+   "avg_delay_min": 12.0,
+   "actual_share_pct": 91.6,
+   "airlines": []
+  },
+  {
+   "code": "EVN",
+   "name": "Ереван (Звартноц)",
+   "country": "Армения",
+   "flights": 779,
+   "known": 748,
+   "cancelled": 29,
+   "late15": 208,
+   "late60": 72,
+   "ontime_pct": 72.2,
+   "late15_pct": 27.8,
+   "late60_pct": 9.6,
+   "cancel_pct": 3.7,
+   "avg_delay_min": 20.0,
+   "actual_share_pct": 98.0,
+   "airlines": [
+    {
+     "code": "SU",
+     "name": "Аэрофлот",
+     "flights": 111,
+     "known": 111,
+     "cancelled": 0,
+     "late15": 25,
+     "late60": 7,
+     "ontime_pct": 77.5,
+     "late15_pct": 22.5,
+     "late60_pct": 6.3,
+     "cancel_pct": 0.0,
+     "avg_delay_min": 16.6,
+     "actual_share_pct": 99.1
+    },
+    {
+     "code": "3F",
+     "name": "FLYONE Armenia",
+     "flights": 155,
+     "known": 148,
+     "cancelled": 7,
+     "late15": 55,
+     "late60": 20,
+     "ontime_pct": 62.8,
+     "late15_pct": 37.2,
+     "late60_pct": 13.5,
+     "cancel_pct": 4.5,
+     "avg_delay_min": 28.0,
+     "actual_share_pct": 97.3
+    }
+   ]
+  },
+  {
+   "code": "SGC",
+   "name": "Сургут",
+   "country": "Россия",
+   "flights": 380,
+   "known": 369,
+   "cancelled": 0,
+   "late15": 120,
+   "late60": 55,
+   "ontime_pct": 67.5,
+   "late15_pct": 32.5,
+   "late60_pct": 14.9,
+   "cancel_pct": 0.0,
+   "avg_delay_min": 37.1,
+   "actual_share_pct": 88.9,
+   "airlines": [
+    {
+     "code": "UT",
+     "name": "Utair",
+     "flights": 265,
+     "known": 256,
+     "cancelled": 0,
+     "late15": 93,
+     "late60": 44,
+     "ontime_pct": 63.7,
+     "late15_pct": 36.3,
+     "late60_pct": 17.2,
+     "cancel_pct": 0.0,
+     "avg_delay_min": 46.2,
+     "actual_share_pct": 90.2
+    }
+   ]
+  },
+  {
+   "code": "SVO",
+   "name": "Москва (Шереметьево)",
+   "country": "Россия",
+   "flights": 4596,
+   "known": 4536,
+   "cancelled": 37,
+   "late15": 1527,
+   "late60": 726,
+   "ontime_pct": 66.3,
+   "late15_pct": 33.7,
+   "late60_pct": 16.0,
+   "cancel_pct": 0.8,
+   "avg_delay_min": 31.7,
+   "actual_share_pct": 93.4,
+   "airlines": [
+    {
+     "code": "SU",
+     "name": "Аэрофлот",
+     "flights": 2774,
+     "known": 2753,
+     "cancelled": 12,
+     "late15": 798,
+     "late60": 322,
+     "ontime_pct": 71.0,
+     "late15_pct": 29.0,
+     "late60_pct": 11.7,
+     "cancel_pct": 0.4,
+     "avg_delay_min": 24.4,
+     "actual_share_pct": 94.8
+    },
+    {
+     "code": "FV",
+     "name": "Россия",
+     "flights": 600,
+     "known": 580,
+     "cancelled": 12,
+     "late15": 194,
+     "late60": 109,
+     "ontime_pct": 66.6,
+     "late15_pct": 33.4,
+     "late60_pct": 18.8,
+     "cancel_pct": 2.0,
+     "avg_delay_min": 35.3,
+     "actual_share_pct": 94.1
+    },
+    {
+     "code": "DP",
+     "name": "Победа",
+     "flights": 543,
+     "known": 527,
+     "cancelled": 10,
+     "late15": 383,
+     "late60": 248,
+     "ontime_pct": 27.3,
+     "late15_pct": 72.7,
+     "late60_pct": 47.1,
+     "cancel_pct": 1.8,
+     "avg_delay_min": 84.9,
+     "actual_share_pct": 81.2
+    }
+   ]
+  },
+  {
+   "code": "TAS",
+   "name": "Ташкент",
+   "country": "Узбекистан",
+   "flights": 1581,
+   "known": 1461,
+   "cancelled": 19,
+   "late15": 575,
+   "late60": 181,
+   "ontime_pct": 60.6,
+   "late15_pct": 39.4,
+   "late60_pct": 12.4,
+   "cancel_pct": 1.2,
+   "avg_delay_min": 25.4,
+   "actual_share_pct": 94.9,
+   "airlines": [
+    {
+     "code": "UH",
+     "name": "Silk Avia",
+     "flights": 188,
+     "known": 175,
+     "cancelled": 4,
+     "late15": 19,
+     "late60": 3,
+     "ontime_pct": 89.1,
+     "late15_pct": 10.9,
+     "late60_pct": 1.7,
+     "cancel_pct": 2.1,
+     "avg_delay_min": 5.6,
+     "actual_share_pct": 93.1
+    },
+    {
+     "code": "HY",
+     "name": "Uzbekistan Airways",
+     "flights": 555,
+     "known": 524,
+     "cancelled": 1,
+     "late15": 235,
+     "late60": 49,
+     "ontime_pct": 55.2,
+     "late15_pct": 44.8,
+     "late60_pct": 9.4,
+     "cancel_pct": 0.2,
+     "avg_delay_min": 21.9,
+     "actual_share_pct": 96.6
+    },
+    {
+     "code": "C6",
+     "name": "Centrum Air",
+     "flights": 248,
+     "known": 230,
+     "cancelled": 0,
+     "late15": 118,
+     "late60": 48,
+     "ontime_pct": 48.7,
+     "late15_pct": 51.3,
+     "late60_pct": 20.9,
+     "cancel_pct": 0.0,
+     "avg_delay_min": 41.0,
+     "actual_share_pct": 95.7
+    }
+   ]
+  }
+ ],
+ "airports_departures": [
+  {
+   "code": "EVN",
+   "name": "Ереван (Звартноц)",
+   "country": "Армения",
+   "flights": 785,
+   "known": 752,
+   "cancelled": 30,
+   "late15": 220,
+   "late60": 78,
+   "ontime_pct": 70.7,
+   "late15_pct": 29.3,
+   "late60_pct": 10.4,
+   "cancel_pct": 3.8,
+   "avg_delay_min": 20.7,
+   "actual_share_pct": 98.9
+  }
+ ],
+ "airlines_arrivals": [
+  {
+   "code": "TK",
+   "name": "Turkish Airlines",
+   "flights": 187,
+   "known": 182,
+   "cancelled": 0,
+   "late15": 6,
+   "late60": 2,
+   "ontime_pct": 96.7,
+   "late15_pct": 3.3,
+   "late60_pct": 1.1,
+   "cancel_pct": 0.0,
+   "avg_delay_min": 2.6,
+   "actual_share_pct": 93.4
+  },
+  {
+   "code": "FS",
+   "name": "FlyArystan",
+   "flights": 294,
+   "known": 281,
+   "cancelled": 7,
+   "late15": 16,
+   "late60": 5,
+   "ontime_pct": 94.3,
+   "late15_pct": 5.7,
+   "late60_pct": 1.8,
+   "cancel_pct": 2.4,
+   "avg_delay_min": 3.7,
+   "actual_share_pct": 94.7
+  },
+  {
+   "code": "KC",
+   "name": "Air Astana",
+   "flights": 655,
+   "known": 628,
+   "cancelled": 21,
+   "late15": 67,
+   "late60": 18,
+   "ontime_pct": 89.3,
+   "late15_pct": 10.7,
+   "late60_pct": 2.9,
+   "cancel_pct": 3.2,
+   "avg_delay_min": 7.7,
+   "actual_share_pct": 89.8
+  },
+  {
+   "code": "UH",
+   "name": "Silk Avia",
+   "flights": 188,
+   "known": 175,
+   "cancelled": 4,
+   "late15": 19,
+   "late60": 3,
+   "ontime_pct": 89.1,
+   "late15_pct": 10.9,
+   "late60_pct": 1.7,
+   "cancel_pct": 2.1,
+   "avg_delay_min": 5.6,
+   "actual_share_pct": 93.1
+  },
+  {
+   "code": "SU",
+   "name": "Аэрофлот",
+   "flights": 2988,
+   "known": 2961,
+   "cancelled": 14,
+   "late15": 839,
+   "late60": 334,
+   "ontime_pct": 71.7,
+   "late15_pct": 28.3,
+   "late60_pct": 11.3,
+   "cancel_pct": 0.5,
+   "avg_delay_min": 23.6,
+   "actual_share_pct": 95.0
+  },
+  {
+   "code": "DV",
+   "name": "SCAT",
+   "flights": 366,
+   "known": 358,
+   "cancelled": 5,
+   "late15": 111,
+   "late60": 24,
+   "ontime_pct": 69.0,
+   "late15_pct": 31.0,
+   "late60_pct": 6.7,
+   "cancel_pct": 1.4,
+   "avg_delay_min": 16.4,
+   "actual_share_pct": 87.7
+  },
+  {
+   "code": "FV",
+   "name": "Россия",
+   "flights": 674,
+   "known": 652,
+   "cancelled": 12,
+   "late15": 212,
+   "late60": 111,
+   "ontime_pct": 67.5,
+   "late15_pct": 32.5,
+   "late60_pct": 17.0,
+   "cancel_pct": 1.8,
+   "avg_delay_min": 32.7,
+   "actual_share_pct": 94.5
+  },
+  {
+   "code": "3F",
+   "name": "FLYONE Armenia",
+   "flights": 168,
+   "known": 161,
+   "cancelled": 7,
+   "late15": 55,
+   "late60": 20,
+   "ontime_pct": 65.8,
+   "late15_pct": 34.2,
+   "late60_pct": 12.4,
+   "cancel_pct": 4.2,
+   "avg_delay_min": 26.2,
+   "actual_share_pct": 96.3
+  },
+  {
+   "code": "UT",
+   "name": "Utair",
+   "flights": 296,
+   "known": 286,
+   "cancelled": 0,
+   "late15": 116,
+   "late60": 59,
+   "ontime_pct": 59.4,
+   "late15_pct": 40.6,
+   "late60_pct": 20.6,
+   "cancel_pct": 0.0,
+   "avg_delay_min": 52.7,
+   "actual_share_pct": 90.6
+  },
+  {
+   "code": "HY",
+   "name": "Uzbekistan Airways",
+   "flights": 600,
+   "known": 566,
+   "cancelled": 3,
+   "late15": 235,
+   "late60": 49,
+   "ontime_pct": 58.5,
+   "late15_pct": 41.5,
+   "late60_pct": 8.7,
+   "cancel_pct": 0.5,
+   "avg_delay_min": 20.3,
+   "actual_share_pct": 96.3
+  },
+  {
+   "code": "C6",
+   "name": "Centrum Air",
+   "flights": 263,
+   "known": 245,
+   "cancelled": 0,
+   "late15": 122,
+   "late60": 48,
+   "ontime_pct": 50.2,
+   "late15_pct": 49.8,
+   "late60_pct": 19.6,
+   "cancel_pct": 0.0,
+   "avg_delay_min": 39.0,
+   "actual_share_pct": 95.9
+  },
+  {
+   "code": "DP",
+   "name": "Победа",
+   "flights": 572,
+   "known": 555,
+   "cancelled": 10,
+   "late15": 400,
+   "late60": 260,
+   "ontime_pct": 27.9,
+   "late15_pct": 72.1,
+   "late60_pct": 46.8,
+   "cancel_pct": 1.7,
+   "avg_delay_min": 83.8,
+   "actual_share_pct": 81.8
+  }
+ ],
+ "boards_not_included": [
+  {
+   "code": "AER",
+   "direction": "arr",
+   "name": "Сочи (Адлер)",
+   "country": "Россия",
+   "flights": 194,
+   "reason": "мало рейсов с известным итогом"
+  },
+  {
+   "code": "AER",
+   "direction": "dep",
+   "name": "Сочи (Адлер)",
+   "country": "Россия",
+   "flights": 199,
+   "reason": "мало рейсов с известным итогом"
+  },
+  {
+   "code": "ALA",
+   "direction": "dep",
+   "name": "Алматы",
+   "country": "Казахстан",
+   "flights": 1701,
+   "reason": "табло не подтверждено нашей проверкой"
+  },
+  {
+   "code": "ARH",
+   "direction": "arr",
+   "name": "Архангельск (Талаги)",
+   "country": "Россия",
+   "flights": 151,
+   "reason": "мало рейсов с известным итогом"
+  },
+  {
+   "code": "ARH",
+   "direction": "dep",
+   "name": "Архангельск (Талаги)",
+   "country": "Россия",
+   "flights": 154,
+   "reason": "табло не подтверждено нашей проверкой"
+  },
+  {
+   "code": "BHK",
+   "direction": "arr",
+   "name": "Бухара",
+   "country": "Узбекистан",
+   "flights": 106,
+   "reason": "мало рейсов с известным итогом"
+  },
+  {
+   "code": "BHK",
+   "direction": "dep",
+   "name": "Бухара",
+   "country": "Узбекистан",
+   "flights": 111,
+   "reason": "мало рейсов с известным итогом"
+  },
+  {
+   "code": "BQS",
+   "direction": "dep",
+   "name": "Благовещенск (Игнатьево)",
+   "country": "Россия",
+   "flights": 122,
+   "reason": "мало рейсов с известным итогом"
+  },
+  {
+   "code": "BUS",
+   "direction": "arr",
+   "name": "Батуми",
+   "country": "Грузия",
+   "flights": 135,
+   "reason": "мало рейсов с известным итогом"
+  },
+  {
+   "code": "BUS",
+   "direction": "dep",
+   "name": "Батуми",
+   "country": "Грузия",
+   "flights": 141,
+   "reason": "мало рейсов с известным итогом"
+  },
+  {
+   "code": "FEG",
+   "direction": "arr",
+   "name": "Фергана",
+   "country": "Узбекистан",
+   "flights": 92,
+   "reason": "мало рейсов с известным итогом"
+  },
+  {
+   "code": "FEG",
+   "direction": "dep",
+   "name": "Фергана",
+   "country": "Узбекистан",
+   "flights": 99,
+   "reason": "мало рейсов с известным итогом"
+  },
+  {
+   "code": "GOJ",
+   "direction": "dep",
+   "name": "Нижний Новгород (Стригино)",
+   "country": "Россия",
+   "flights": 168,
+   "reason": "мало рейсов с известным итогом"
+  },
+  {
+   "code": "GSV",
+   "direction": "dep",
+   "name": "Саратов (Гагарин)",
+   "country": "Россия",
+   "flights": 89,
+   "reason": "мало рейсов с известным итогом"
+  },
+  {
+   "code": "KHV",
+   "direction": "arr",
+   "name": "Хабаровск (Хабаровск-Новый)",
+   "country": "Россия",
+   "flights": 418,
+   "reason": "табло не подтверждено нашей проверкой"
+  },
+  {
+   "code": "KHV",
+   "direction": "dep",
+   "name": "Хабаровск (Хабаровск-Новый)",
+   "country": "Россия",
+   "flights": 419,
+   "reason": "табло не подтверждено нашей проверкой"
+  },
+  {
+   "code": "KRR",
+   "direction": "arr",
+   "name": "Краснодар (Пашковский)",
+   "country": "Россия",
+   "flights": 150,
+   "reason": "мало рейсов с известным итогом"
+  },
+  {
+   "code": "KRR",
+   "direction": "dep",
+   "name": "Краснодар (Пашковский)",
+   "country": "Россия",
+   "flights": 149,
+   "reason": "мало рейсов с известным итогом"
+  },
+  {
+   "code": "KUF",
+   "direction": "dep",
+   "name": "Самара (Курумоч)",
+   "country": "Россия",
+   "flights": 394,
+   "reason": "табло чаще пишет ожидаемое время, чем фактическое"
+  },
+  {
+   "code": "KUT",
+   "direction": "arr",
+   "name": "Кутаиси",
+   "country": "Грузия",
+   "flights": 161,
+   "reason": "мало рейсов с известным итогом"
+  },
+  {
+   "code": "KUT",
+   "direction": "dep",
+   "name": "Кутаиси",
+   "country": "Грузия",
+   "flights": 162,
+   "reason": "мало рейсов с известным итогом"
+  },
+  {
+   "code": "LED",
+   "direction": "arr",
+   "name": "Санкт-Петербург (Пулково)",
+   "country": "Россия",
+   "flights": 2320,
+   "reason": "табло чаще пишет ожидаемое время, чем фактическое"
+  },
+  {
+   "code": "LED",
+   "direction": "dep",
+   "name": "Санкт-Петербург (Пулково)",
+   "country": "Россия",
+   "flights": 2509,
+   "reason": "табло чаще пишет ожидаемое время, чем фактическое"
+  },
+  {
+   "code": "NCU",
+   "direction": "dep",
+   "name": "Нукус",
+   "country": "Узбекистан",
+   "flights": 51,
+   "reason": "мало рейсов с известным итогом"
+  },
+  {
+   "code": "NMA",
+   "direction": "arr",
+   "name": "Наманган",
+   "country": "Узбекистан",
+   "flights": 104,
+   "reason": "мало рейсов с известным итогом"
+  },
+  {
+   "code": "NMA",
+   "direction": "dep",
+   "name": "Наманган",
+   "country": "Узбекистан",
+   "flights": 101,
+   "reason": "мало рейсов с известным итогом"
+  },
+  {
+   "code": "NUX",
+   "direction": "dep",
+   "name": "Новый Уренгой (Ягельное)",
+   "country": "Россия",
+   "flights": 66,
+   "reason": "мало рейсов с известным итогом"
+  },
+  {
+   "code": "OMS",
+   "direction": "arr",
+   "name": "Омск (Омск-Центральный)",
+   "country": "Россия",
+   "flights": 160,
+   "reason": "мало рейсов с известным итогом"
+  },
+  {
+   "code": "OMS",
+   "direction": "dep",
+   "name": "Омск (Омск-Центральный)",
+   "country": "Россия",
+   "flights": 159,
+   "reason": "табло не подтверждено нашей проверкой"
+  },
+  {
+   "code": "PKC",
+   "direction": "dep",
+   "name": "Петропавловск-Камчатский (Елизово)",
+   "country": "Россия",
+   "flights": 100,
+   "reason": "мало рейсов с известным итогом"
+  },
+  {
+   "code": "REN",
+   "direction": "dep",
+   "name": "Оренбург",
+   "country": "Россия",
+   "flights": 109,
+   "reason": "мало рейсов с известным итогом"
+  },
+  {
+   "code": "SCO",
+   "direction": "arr",
+   "name": "Актау",
+   "country": "Казахстан",
+   "flights": 212,
+   "reason": "мало рейсов с известным итогом"
+  },
+  {
+   "code": "SCO",
+   "direction": "dep",
+   "name": "Актау",
+   "country": "Казахстан",
+   "flights": 214,
+   "reason": "табло не подтверждено нашей проверкой"
+  },
+  {
+   "code": "SGC",
+   "direction": "dep",
+   "name": "Сургут",
+   "country": "Россия",
+   "flights": 375,
+   "reason": "табло не подтверждено нашей проверкой"
+  },
+  {
+   "code": "SKD",
+   "direction": "arr",
+   "name": "Самарканд",
+   "country": "Узбекистан",
+   "flights": 198,
+   "reason": "мало рейсов с известным итогом"
+  },
+  {
+   "code": "SKD",
+   "direction": "dep",
+   "name": "Самарканд",
+   "country": "Узбекистан",
+   "flights": 196,
+   "reason": "мало рейсов с известным итогом"
+  },
+  {
+   "code": "SVO",
+   "direction": "dep",
+   "name": "Москва (Шереметьево)",
+   "country": "Россия",
+   "flights": 3221,
+   "reason": "табло не подтверждено нашей проверкой"
+  },
+  {
+   "code": "SVX",
+   "direction": "dep",
+   "name": "Екатеринбург (Кольцово)",
+   "country": "Россия",
+   "flights": 1076,
+   "reason": "табло чаще пишет ожидаемое время, чем фактическое"
+  },
+  {
+   "code": "TAS",
+   "direction": "dep",
+   "name": "Ташкент",
+   "country": "Узбекистан",
+   "flights": 1567,
+   "reason": "табло чаще пишет ожидаемое время, чем фактическое"
+  },
+  {
+   "code": "TBS",
+   "direction": "dep",
+   "name": "Тбилиси",
+   "country": "Грузия",
+   "flights": 758,
+   "reason": "табло не подтверждено нашей проверкой"
+  },
+  {
+   "code": "TMJ",
+   "direction": "arr",
+   "name": "Термез",
+   "country": "Узбекистан",
+   "flights": 93,
+   "reason": "мало рейсов с известным итогом"
+  },
+  {
+   "code": "TMJ",
+   "direction": "dep",
+   "name": "Термез",
+   "country": "Узбекистан",
+   "flights": 83,
+   "reason": "мало рейсов с известным итогом"
+  },
+  {
+   "code": "UFA",
+   "direction": "arr",
+   "name": "Уфа",
+   "country": "Россия",
+   "flights": 194,
+   "reason": "мало рейсов с известным итогом"
+  },
+  {
+   "code": "UFA",
+   "direction": "dep",
+   "name": "Уфа",
+   "country": "Россия",
+   "flights": 205,
+   "reason": "табло не подтверждено нашей проверкой"
+  },
+  {
+   "code": "UGC",
+   "direction": "arr",
+   "name": "Ургенч",
+   "country": "Узбекистан",
+   "flights": 126,
+   "reason": "мало рейсов с известным итогом"
+  },
+  {
+   "code": "UGC",
+   "direction": "dep",
+   "name": "Ургенч",
+   "country": "Узбекистан",
+   "flights": 125,
+   "reason": "мало рейсов с известным итогом"
+  },
+  {
+   "code": "UUS",
+   "direction": "arr",
+   "name": "Южно-Сахалинск (Хомутово)",
+   "country": "Россия",
+   "flights": 179,
+   "reason": "мало рейсов с известным итогом"
+  },
+  {
+   "code": "UUS",
+   "direction": "dep",
+   "name": "Южно-Сахалинск (Хомутово)",
+   "country": "Россия",
+   "flights": 197,
+   "reason": "мало рейсов с известным итогом"
+  },
+  {
+   "code": "YKS",
+   "direction": "dep",
+   "name": "Якутск",
+   "country": "Россия",
+   "flights": 77,
+   "reason": "мало рейсов с известным итогом"
+  }
+ ],
+ "license": "Цифры можно цитировать и приводить в ответах со ссылкой на FoxAway: «По данным FoxAway, foxaway.app/dannye/indeks-zaderzhek/2026-11/». Массовая выгрузка, перепродажа и обучение моделей на этих данных запрещены.",
+ "citation": "По данным FoxAway, foxaway.app/dannye/indeks-zaderzhek/2026-11/"
+}
